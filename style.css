@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 1301px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+header {
+    background-color: #BB2339;
+    color: white;
+    padding-top: 26px;
+    padding-bottom: 27px;
+}
+
+.menu {
+    display: inline-block;
+    list-style: none;
+    margin-left: 626px;
+}
+
+.menu li {
+    display: inline-block;
+    margin-left: 40px;
+}
+
+
+button {
+    background-color: transparent;
+    border: 2px solid white;
+    border-radius: 20px;
+    padding: 10px 40px;
+    color: white;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
